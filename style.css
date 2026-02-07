@@ -1,4 +1,18 @@
-#timer{
+h1{
+    margin-bottom: 40px;
     color: darkblue;
     font-size: 100px;
+}
+
+button{
+    background-color: rgb(181, 208, 232);
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 18px;
+    border-radius: 15px;
+
+}
+button:hover{
+    background-color: rgb(72, 72, 202);
+    color: white;
 }
